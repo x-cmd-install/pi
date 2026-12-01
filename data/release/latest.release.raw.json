@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 18209567,
       "digest": "sha256:e563ac817144441720a91873451260509fea21769b570d5a155f71f34798267f",
-      "download_count": 198,
+      "download_count": 268,
       "created_at": "2026-11-27T16:39:26Z",
       "updated_at": "2026-11-27T16:39:27Z",
       "browser_download_url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-1.7.0-source.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 52151,
       "digest": "sha256:b5a15d21f7805cbbb35165202a1177675b675aadf7fca73a4baf24f81527dc82",
-      "download_count": 505,
+      "download_count": 808,
       "created_at": "2026-11-27T16:39:29Z",
       "updated_at": "2026-11-27T16:39:29Z",
       "browser_download_url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-coding-agent-install-package-lock.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 317,
       "digest": "sha256:d7624bfaff7ffc52e677d48b005ce73f6507d1a57bfdcdaf6b4c328166c16202",
-      "download_count": 489,
+      "download_count": 729,
       "created_at": "2026-11-27T16:39:29Z",
       "updated_at": "2026-11-27T16:39:29Z",
       "browser_download_url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-coding-agent-install-package.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 48159938,
       "digest": "sha256:ff95a9ae160a55bb0417b35031a86c3fa52b39216999fba540b53568f2efc6eb",
-      "download_count": 5192,
+      "download_count": 8671,
       "created_at": "2026-11-27T16:39:26Z",
       "updated_at": "2026-11-27T16:39:28Z",
       "browser_download_url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-darwin-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 50667023,
       "digest": "sha256:427d03ed20d14ddeddbe610f56cc7a493f5880f5800e0ecae174284a0a9c4691",
-      "download_count": 1340,
+      "download_count": 3732,
       "created_at": "2026-11-27T16:39:26Z",
       "updated_at": "2026-11-27T16:39:28Z",
       "browser_download_url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-darwin-x64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 58873239,
       "digest": "sha256:cd209cfc90fb94fb4b00ccd785a8d64a4a154f924e52f88febeb6cf36d5c9a24",
-      "download_count": 1894,
+      "download_count": 3428,
       "created_at": "2026-11-27T16:39:26Z",
       "updated_at": "2026-11-27T16:39:28Z",
       "browser_download_url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 59006255,
       "digest": "sha256:42f7ed67e83f727fe51dd2746d50dc45c7d1784159a9518296a282402ac68f4a",
-      "download_count": 22620,
+      "download_count": 29540,
       "created_at": "2026-11-27T16:39:26Z",
       "updated_at": "2026-11-27T16:39:29Z",
       "browser_download_url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-x64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 56702477,
       "digest": "sha256:603d4eb1b85a233ba395aa0166c53fc219df56680a85332f0bdbfef0c98967f4",
-      "download_count": 139,
+      "download_count": 213,
       "created_at": "2026-11-27T16:39:29Z",
       "updated_at": "2026-11-27T16:39:31Z",
       "browser_download_url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-windows-arm64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 62025323,
       "digest": "sha256:e98bb945fb7f6917a4bea1956759ce9faf07cf6bdd8c42bfef521eccf2276a17",
-      "download_count": 6891,
+      "download_count": 9037,
       "created_at": "2026-11-27T16:39:28Z",
       "updated_at": "2026-11-27T16:39:31Z",
       "browser_download_url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-windows-x64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 822,
       "digest": "sha256:cd1775f6f6540fb803d2ab966fd656348901c7f823603f9ffdf368f09f6055d7",
-      "download_count": 2722,
+      "download_count": 6065,
       "created_at": "2026-11-27T16:39:29Z",
       "updated_at": "2026-11-27T16:39:29Z",
       "browser_download_url": "https://github.com/earendil-works/pi/releases/download/v1.7.0/SHA256SUMS"
