@@ -1,0 +1,244 @@
+about:
+  description: "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+  license: MIT
+  homepage: 
+  head: d5ff952
+  archived: false
+  latestVersion: "v1.7.0"
+  latestRelease: "v1.7.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T23:26:20Z
+timeline:
+  created: 2025-08-09
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-27
+  lastRelease: 2026-11-27
+  lastPrerelease: 
+popularity:
+  star: 125298
+  watcher: 351
+  fork: 16224
+  release: 281
+  contributor: 319
+  pullRequest: 3993
+  issue: 8321
+language:
+  TypeScript: 42992598
+  HTML: 3580011
+  JavaScript: 505818
+  Swift: 480807
+  CSS: 439641
+  C#: 305852
+  Shell: 90878
+  Python: 45957
+  C: 37872
+  PowerShell: 28098
+  Nix: 6991
+  Objective-C: 5876
+  Dockerfile: 4475
+  Makefile: 2545
+  Batchfile: 338
+totalBytes: 48527757
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 6
+    mergedPR: 223
+    openPR: 20
+    closedIssue: 588
+    openIssue: 86
+    commit: 2666
+  last60d:
+    since: 2026-10-03
+    release: 14
+    mergedPR: 357
+    openPR: 30
+    closedIssue: 1413
+    openIssue: 188
+    commit: 3404
+  last90d:
+    since: 2026-09-03
+    release: 24
+    mergedPR: 446
+    openPR: 35
+    closedIssue: 2354
+    openIssue: 242
+    commit: 3857
+  last180d:
+    since: 2026-06-05
+    release: 55
+    mergedPR: 824
+    openPR: 39
+    closedIssue: 4810
+    openIssue: 271
+    commit: 5704
+  last360d:
+    since: 2025-12-07
+    release: 100
+    mergedPR: 1400
+    openPR: 39
+    closedIssue: 7956
+    openIssue: 278
+    commit: 9324
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 1424
+    openPR: 39
+    closedIssue: 8043
+    openIssue: 278
+    commit: 10200
+total:
+  release: 281
+  mergedPR: 1425
+  openPR: 43
+  closedIssue: 8043
+  openIssue: 278
+  commit: 10200
+---
+path: /home/runner/.x-repo/github.com/earendil-works/pi
+collectedAt: 2026-12-02T23:26:44Z
+loc:
+  TypeScript:
+    code: 852122
+    comments: 102052
+    blanks: 77741
+    files: 4687
+  Json:
+    code: 50681
+    comments: 0
+    blanks: 22
+    files: 452
+  Tsx:
+    code: 45807
+    comments: 5960
+    blanks: 2381
+    files: 286
+  Html:
+    code: 28427
+    comments: 62
+    blanks: 506
+    files: 41
+  Css:
+    code: 13432
+    comments: 1416
+    blanks: 1207
+    files: 91
+  JavaScript:
+    code: 12807
+    comments: 628
+    blanks: 1019
+    files: 81
+  Rust:
+    code: 9638
+    comments: 201
+    blanks: 679
+    files: 32
+  Swift:
+    code: 7924
+    comments: 1636
+    blanks: 823
+    files: 70
+  CSharp:
+    code: 4722
+    comments: 1678
+    blanks: 665
+    files: 53
+  Sh:
+    code: 1268
+    comments: 236
+    blanks: 156
+    files: 20
+  Python:
+    code: 944
+    comments: 23
+    blanks: 180
+    files: 5
+  C:
+    code: 726
+    comments: 23
+    blanks: 79
+    files: 5
+  PowerShell:
+    code: 439
+    comments: 83
+    blanks: 27
+    files: 7
+  Bash:
+    code: 392
+    comments: 112
+    blanks: 35
+    files: 1
+  CHeader:
+    code: 333
+    comments: 6
+    blanks: 30
+    files: 3
+  Nix:
+    code: 195
+    comments: 14
+    blanks: 27
+    files: 2
+  ObjectiveC:
+    code: 125
+    comments: 0
+    blanks: 7
+    files: 1
+  MsBuild:
+    code: 97
+    comments: 24
+    blanks: 0
+    files: 4
+  Dockerfile:
+    code: 78
+    comments: 12
+    blanks: 11
+    files: 3
+  Toml:
+    code: 34
+    comments: 0
+    blanks: 4
+    files: 2
+  XcodeConfig:
+    code: 34
+    comments: 16
+    blanks: 9
+    files: 3
+  Makefile:
+    code: 32
+    comments: 12
+    blanks: 11
+    files: 1
+  Xaml:
+    code: 31
+    comments: 5
+    blanks: 0
+    files: 2
+  Batch:
+    code: 11
+    comments: 0
+    blanks: 3
+    files: 1
+  Svg:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 4
+  Markdown:
+    code: 0
+    comments: 115851
+    blanks: 24959
+    files: 369
+  Text:
+    code: 0
+    comments: 23
+    blanks: 4
+    files: 7
+total:
+  code: 1043778
+  comments: 232085
+  blanks: 111356
+  files: 6233
+---
+
+---
