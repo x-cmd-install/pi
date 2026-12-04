@@ -1,0 +1,244 @@
+about:
+  description: "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+  license: MIT
+  homepage: 
+  head: 203feef
+  archived: false
+  latestVersion: "v1.8.0"
+  latestRelease: "v1.8.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-04T03:25:19Z
+timeline:
+  created: 2025-08-09
+  lastCommit: 2026-12-04
+  lastVersion: 2026-12-03
+  lastRelease: 2026-12-03
+  lastPrerelease: 
+popularity:
+  star: 125507
+  watcher: 350
+  fork: 16252
+  release: 282
+  contributor: 319
+  pullRequest: 3997
+  issue: 8343
+language:
+  TypeScript: 46539057
+  HTML: 3573042
+  Swift: 538062
+  JavaScript: 499497
+  CSS: 462624
+  C#: 413520
+  Shell: 92263
+  Python: 45957
+  C: 37872
+  PowerShell: 28220
+  Nix: 6991
+  Objective-C: 5876
+  Dockerfile: 4475
+  Makefile: 2545
+  Batchfile: 338
+totalBytes: 52250339
+recent:
+  last30d:
+    since: 2026-11-04
+    release: 6
+    mergedPR: 190
+    openPR: 23
+    closedIssue: 560
+    openIssue: 85
+    commit: 3210
+  last60d:
+    since: 2026-10-05
+    release: 13
+    mergedPR: 356
+    openPR: 33
+    closedIssue: 1366
+    openIssue: 181
+    commit: 3948
+  last90d:
+    since: 2026-09-05
+    release: 24
+    mergedPR: 436
+    openPR: 39
+    closedIssue: 2299
+    openIssue: 237
+    commit: 4401
+  last180d:
+    since: 2026-06-07
+    release: 56
+    mergedPR: 825
+    openPR: 43
+    closedIssue: 4814
+    openIssue: 270
+    commit: 6248
+  last360d:
+    since: 2025-12-09
+    release: 100
+    mergedPR: 1398
+    openPR: 43
+    closedIssue: 7970
+    openIssue: 277
+    commit: 9868
+  last720d:
+    since: 2024-12-14
+    release: 100
+    mergedPR: 1425
+    openPR: 43
+    closedIssue: 8066
+    openIssue: 277
+    commit: 10744
+total:
+  release: 282
+  mergedPR: 1426
+  openPR: 47
+  closedIssue: 8066
+  openIssue: 277
+  commit: 10744
+---
+path: /home/runner/.x-repo/github.com/earendil-works/pi
+collectedAt: 2026-12-04T03:25:46Z
+loc:
+  TypeScript:
+    code: 915698
+    comments: 112473
+    blanks: 82710
+    files: 5149
+  Tsx:
+    code: 55116
+    comments: 7412
+    blanks: 2926
+    files: 384
+  Json:
+    code: 52424
+    comments: 0
+    blanks: 22
+    files: 492
+  Html:
+    code: 28401
+    comments: 47
+    blanks: 506
+    files: 41
+  JavaScript:
+    code: 18477
+    comments: 939
+    blanks: 1054
+    files: 82
+  Css:
+    code: 14161
+    comments: 1523
+    blanks: 1350
+    files: 106
+  Rust:
+    code: 9670
+    comments: 201
+    blanks: 680
+    files: 32
+  Swift:
+    code: 8775
+    comments: 1827
+    blanks: 888
+    files: 74
+  CSharp:
+    code: 6235
+    comments: 2281
+    blanks: 886
+    files: 60
+  Sh:
+    code: 1268
+    comments: 236
+    blanks: 156
+    files: 20
+  Python:
+    code: 944
+    comments: 23
+    blanks: 180
+    files: 5
+  C:
+    code: 726
+    comments: 23
+    blanks: 79
+    files: 5
+  PowerShell:
+    code: 439
+    comments: 84
+    blanks: 27
+    files: 7
+  Bash:
+    code: 403
+    comments: 119
+    blanks: 35
+    files: 1
+  CHeader:
+    code: 333
+    comments: 6
+    blanks: 30
+    files: 3
+  Nix:
+    code: 195
+    comments: 14
+    blanks: 27
+    files: 2
+  ObjectiveC:
+    code: 125
+    comments: 0
+    blanks: 7
+    files: 1
+  MsBuild:
+    code: 102
+    comments: 30
+    blanks: 0
+    files: 4
+  Dockerfile:
+    code: 78
+    comments: 12
+    blanks: 11
+    files: 3
+  Toml:
+    code: 34
+    comments: 0
+    blanks: 4
+    files: 2
+  XcodeConfig:
+    code: 34
+    comments: 16
+    blanks: 9
+    files: 3
+  Makefile:
+    code: 32
+    comments: 12
+    blanks: 11
+    files: 1
+  Xaml:
+    code: 31
+    comments: 5
+    blanks: 0
+    files: 2
+  Batch:
+    code: 11
+    comments: 0
+    blanks: 3
+    files: 1
+  Svg:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 4
+  Markdown:
+    code: 0
+    comments: 118023
+    blanks: 25131
+    files: 369
+  Text:
+    code: 0
+    comments: 23
+    blanks: 4
+    files: 7
+total:
+  code: 1127062
+  comments: 247353
+  blanks: 117473
+  files: 6860
+---
+
+---
