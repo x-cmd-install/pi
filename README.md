@@ -14,15 +14,15 @@ x install pi
 
 ## Code insight
 
-Total: **1,191,256** lines of code across **5934** files in the top 5 languages.
+Total: **1,225,672** lines of code across **6201** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 893,073 | 107,890 | 80,636 | 4994 |
-| Json | 176,227 | 0 | 22 | 441 |
-| Tsx | 48,082 | 5,736 | 2,396 | 338 |
-| JavaScript | 15,894 | 802 | 1,041 | 82 |
-| Swift | 12,095 | 2,652 | 1,169 | 79 |
+| TypeScript | 921,284 | 112,468 | 82,972 | 5227 |
+| Json | 176,245 | 0 | 22 | 441 |
+| Tsx | 51,871 | 6,319 | 2,550 | 370 |
+| JavaScript | 15,909 | 824 | 1,047 | 83 |
+| Swift | 12,153 | 2,677 | 1,174 | 80 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **1,191,256** lines of code across **5934** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.0` (2026-12-03)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 126,185 · **Forks**: 16,329 · **Open issues**: 8,401 · **Contributors**: 319
+- **Stars**: 126,383 · **Forks**: 16,363 · **Open issues**: 8,420 · **Contributors**: 319
 
 ## Totals (cumulative)
 
-- **Releases**: 282 · **Merged PRs**: 1433 · **Open PRs**: 55 · **Closed issues**: 8122 · **Open issues**: 279 · **Commits**: 11410
+- **Releases**: 282 · **Merged PRs**: 1436 · **Open PRs**: 55 · **Closed issues**: 8140 · **Open issues**: 280 · **Commits**: 11856
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 6 | 178 | 30 | 558 | 84 | 3546 |
-| last60d | 2026-10-09 | 10 | 354 | 39 | 1290 | 154 | 4495 |
-| 90d | 2026-09-09 | 23 | 432 | 48 | 2235 | 234 | 4999 |
-| last180d | 2026-06-11 | 54 | 818 | 51 | 4756 | 272 | 6796 |
-| 360d | 2025-12-13 | 100 | 1397 | 51 | 8012 | 279 | 10395 |
-| last720d | 2024-12-18 | 100 | 1432 | 51 | 8122 | 279 | 11410 |
+| 30d | 2026-11-09 | 6 | 167 | 28 | 561 | 83 | 3992 |
+| last60d | 2026-10-10 | 10 | 356 | 39 | 1280 | 153 | 4941 |
+| 90d | 2026-09-10 | 23 | 433 | 48 | 2212 | 233 | 5445 |
+| last180d | 2026-06-12 | 54 | 819 | 51 | 4755 | 273 | 7242 |
+| 360d | 2025-12-14 | 100 | 1399 | 51 | 8029 | 280 | 10841 |
+| last720d | 2024-12-19 | 100 | 1435 | 51 | 8140 | 280 | 11856 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for pi lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:44:26Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:24:21Z._
