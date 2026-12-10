@@ -1,0 +1,255 @@
+about:
+  description: "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+  license: MIT
+  homepage: 
+  head: 2d39829
+  archived: false
+  latestVersion: "v1.9.0"
+  latestRelease: "v1.9.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-10T17:09:14Z
+timeline:
+  created: 2025-08-09
+  lastCommit: 2026-12-10
+  lastVersion: 2026-12-09
+  lastRelease: 2026-12-09
+  lastPrerelease: 
+popularity:
+  star: 126580
+  watcher: 357
+  fork: 16390
+  release: 283
+  contributor: 319
+  pullRequest: 4037
+  issue: 8445
+language:
+  TypeScript: 48630200
+  HTML: 1231207
+  Swift: 938543
+  C#: 666134
+  JavaScript: 508059
+  CSS: 354406
+  Shell: 243920
+  Python: 52633
+  PowerShell: 44021
+  C: 37872
+  Perl: 18777
+  Nix: 6991
+  Objective-C: 5876
+  Dockerfile: 4475
+  Makefile: 2545
+  Batchfile: 338
+totalBytes: 52745997
+recent:
+  last30d:
+    since: 2026-11-10
+    release: 6
+    mergedPR: 166
+    openPR: 23
+    closedIssue: 553
+    openIssue: 83
+    commit: 0
+  last60d:
+    since: 2026-10-11
+    release: 11
+    mergedPR: 360
+    openPR: 33
+    closedIssue: 1290
+    openIssue: 150
+    commit: 0
+  last90d:
+    since: 2026-09-11
+    release: 24
+    mergedPR: 435
+    openPR: 42
+    closedIssue: 2207
+    openIssue: 231
+    commit: 0
+  last180d:
+    since: 2026-06-13
+    release: 54
+    mergedPR: 824
+    openPR: 45
+    closedIssue: 4762
+    openIssue: 273
+    commit: 0
+  last360d:
+    since: 2025-12-15
+    release: 100
+    mergedPR: 1403
+    openPR: 45
+    closedIssue: 8049
+    openIssue: 280
+    commit: 0
+  last720d:
+    since: 2024-12-20
+    release: 100
+    mergedPR: 1440
+    openPR: 45
+    closedIssue: 8165
+    openIssue: 280
+    commit: 12020
+total:
+  release: 283
+  mergedPR: 1441
+  openPR: 49
+  closedIssue: 8165
+  openIssue: 280
+  commit: 12020
+---
+path: /home/runner/.x-repo/github.com/earendil-works/pi
+collectedAt: 2026-12-10T17:09:36Z
+loc:
+  TypeScript:
+    code: 953137
+    comments: 117758
+    blanks: 85557
+    files: 5456
+  Json:
+    code: 176239
+    comments: 0
+    blanks: 22
+    files: 441
+  Tsx:
+    code: 55867
+    comments: 6990
+    blanks: 2771
+    files: 396
+  JavaScript:
+    code: 15926
+    comments: 825
+    blanks: 1048
+    files: 84
+  Swift:
+    code: 15026
+    comments: 3320
+    blanks: 1491
+    files: 100
+  Rust:
+    code: 12029
+    comments: 252
+    blanks: 848
+    files: 37
+  Css:
+    code: 11966
+    comments: 1072
+    blanks: 1005
+    files: 94
+  Html:
+    code: 11506
+    comments: 43
+    blanks: 152
+    files: 21
+  CSharp:
+    code: 9999
+    comments: 3519
+    blanks: 1238
+    files: 69
+  Sh:
+    code: 3148
+    comments: 897
+    blanks: 337
+    files: 59
+  Python:
+    code: 1043
+    comments: 54
+    blanks: 204
+    files: 7
+  C:
+    code: 726
+    comments: 23
+    blanks: 79
+    files: 5
+  PowerShell:
+    code: 642
+    comments: 159
+    blanks: 43
+    files: 12
+  Bash:
+    code: 485
+    comments: 163
+    blanks: 44
+    files: 1
+  Perl:
+    code: 336
+    comments: 97
+    blanks: 24
+    files: 2
+  CHeader:
+    code: 333
+    comments: 6
+    blanks: 30
+    files: 3
+  Nix:
+    code: 195
+    comments: 14
+    blanks: 27
+    files: 2
+  ObjectiveC:
+    code: 125
+    comments: 0
+    blanks: 7
+    files: 1
+  MsBuild:
+    code: 102
+    comments: 32
+    blanks: 0
+    files: 4
+  Dockerfile:
+    code: 78
+    comments: 12
+    blanks: 11
+    files: 3
+  Xaml:
+    code: 46
+    comments: 8
+    blanks: 0
+    files: 2
+  XcodeConfig:
+    code: 39
+    comments: 25
+    blanks: 9
+    files: 3
+  Toml:
+    code: 35
+    comments: 0
+    blanks: 4
+    files: 2
+  Makefile:
+    code: 32
+    comments: 12
+    blanks: 11
+    files: 1
+  Xml:
+    code: 29
+    comments: 5
+    blanks: 0
+    files: 1
+  Batch:
+    code: 11
+    comments: 0
+    blanks: 3
+    files: 1
+  Svg:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 5
+  Markdown:
+    code: 0
+    comments: 92460
+    blanks: 20218
+    files: 282
+  Text:
+    code: 0
+    comments: 203
+    blanks: 4
+    files: 12
+total:
+  code: 1277052
+  comments: 229457
+  blanks: 115809
+  files: 7106
+---
+
+---
