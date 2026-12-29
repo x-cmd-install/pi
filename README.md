@@ -37,22 +37,22 @@ Total: **1,575,470** lines of code across **8333** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 130,094 · **Forks**: 16,942 · **Open issues**: 8,964 · **Contributors**: 322
+- **Stars**: 130,364 · **Forks**: 16,980 · **Open issues**: 9,002 · **Contributors**: 322
 
 ## Totals (cumulative)
 
-- **Releases**: 287 · **Merged PRs**: 1605 · **Open PRs**: 60 · **Closed issues**: 8677 · **Open issues**: 287 · **Commits**: 16247
+- **Releases**: 287 · **Merged PRs**: 1605 · **Open PRs**: 60 · **Closed issues**: 8733 · **Open issues**: 269 · **Commits**: 16247
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 6 | 203 | 28 | 705 | 32 | 5508 |
-| last60d | 2026-10-29 | 12 | 429 | 40 | 1296 | 109 | 8827 |
-| 90d | 2026-09-29 | 24 | 553 | 48 | 2233 | 219 | 9528 |
-| last180d | 2026-07-01 | 46 | 962 | 55 | 4892 | 276 | 11363 |
-| 360d | 2026-01-02 | 100 | 1506 | 56 | 8478 | 287 | 14353 |
-| last720d | 2025-01-07 | 100 | 1604 | 56 | 8677 | 287 | 16247 |
+| 30d | 2026-11-29 | 6 | 203 | 28 | 735 | 27 | 5508 |
+| last60d | 2026-10-30 | 12 | 416 | 40 | 1328 | 95 | 8827 |
+| 90d | 2026-09-30 | 22 | 547 | 48 | 2235 | 199 | 9528 |
+| last180d | 2026-07-02 | 46 | 961 | 55 | 4926 | 258 | 11363 |
+| 360d | 2026-01-03 | 100 | 1499 | 56 | 8526 | 269 | 14353 |
+| last720d | 2025-01-08 | 100 | 1604 | 56 | 8733 | 269 | 16247 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for pi lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:43:49Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:05:42Z._
