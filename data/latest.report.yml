@@ -2,34 +2,34 @@ about:
   description: "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
   license: MIT
   homepage: 
-  head: 0bf1039
+  head: fb582c9
   archived: false
   latestVersion: "v1.12.0"
   latestRelease: "v1.12.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:55:14Z
+  collectedAt: 2027-01-02T07:28:40Z
 timeline:
   created: 2025-08-09
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-25
   lastRelease: 2026-12-25
   lastPrerelease: 
 popularity:
-  star: 130962
+  star: 131130
   watcher: 370
-  fork: 17082
+  fork: 17098
   release: 287
   contributor: 322
-  pullRequest: 4297
-  issue: 9105
+  pullRequest: 4298
+  issue: 9130
 language:
-  TypeScript: 64417640
+  TypeScript: 65080319
   Swift: 1622369
   HTML: 897480
   C#: 845091
-  CSS: 546786
-  JavaScript: 498365
-  Shell: 387357
+  CSS: 548628
+  JavaScript: 504785
+  Shell: 388284
   PowerShell: 77217
   C: 37872
   Python: 15454
@@ -39,82 +39,82 @@ language:
   Dockerfile: 1970
   Perl: 1594
   Batchfile: 338
-totalBytes: 69364626
+totalBytes: 70036494
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 6
     mergedPR: 176
-    openPR: 26
-    closedIssue: 775
-    openIssue: 24
-    commit: 5518
+    openPR: 22
+    closedIssue: 780
+    openIssue: 23
+    commit: 5563
   last60d:
-    since: 2026-11-02
-    release: 12
-    mergedPR: 403
+    since: 2026-11-03
+    release: 11
+    mergedPR: 387
     openPR: 40
     closedIssue: 1375
     openIssue: 98
-    commit: 8837
+    commit: 8882
   last90d:
-    since: 2026-10-03
-    release: 20
-    mergedPR: 537
+    since: 2026-10-04
+    release: 19
+    mergedPR: 536
     openPR: 48
-    closedIssue: 2208
+    closedIssue: 2216
     openIssue: 192
-    commit: 9538
+    commit: 9583
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 46
-    mergedPR: 954
+    mergedPR: 953
     openPR: 55
-    closedIssue: 4969
+    closedIssue: 4965
     openIssue: 262
-    commit: 11373
+    commit: 11418
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 1472
+    mergedPR: 1463
     openPR: 56
-    closedIssue: 8599
+    closedIssue: 8610
     openIssue: 273
-    commit: 14363
+    commit: 14408
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 1604
     openPR: 56
-    closedIssue: 8832
+    closedIssue: 8857
     openIssue: 273
-    commit: 16257
+    commit: 16302
 total:
   release: 287
   mergedPR: 1605
   openPR: 60
-  closedIssue: 8832
+  closedIssue: 8857
   openIssue: 273
-  commit: 16257
+  commit: 16302
 ---
 path: /home/runner/.x-repo/github.com/earendil-works/pi
-collectedAt: 2027-01-01T07:55:47Z
+collectedAt: 2027-01-02T07:29:20Z
 loc:
   TypeScript:
-    code: 1162189
-    comments: 153649
-    blanks: 103122
-    files: 6579
+    code: 1171622
+    comments: 155034
+    blanks: 103881
+    files: 6671
   Json:
-    code: 184051
+    code: 187447
     comments: 0
     blanks: 22
-    files: 541
+    files: 556
   Tsx:
-    code: 130145
-    comments: 17833
-    blanks: 9248
-    files: 960
+    code: 132609
+    comments: 18100
+    blanks: 9423
+    files: 976
   Swift:
     code: 25811
     comments: 6901
@@ -126,15 +126,15 @@ loc:
     blanks: 1245
     files: 55
   JavaScript:
-    code: 15792
-    comments: 837
-    blanks: 1069
+    code: 15882
+    comments: 849
+    blanks: 1076
     files: 90
   Css:
-    code: 14157
-    comments: 2113
-    blanks: 2553
-    files: 142
+    code: 14185
+    comments: 2125
+    blanks: 2557
+    files: 143
   CSharp:
     code: 12644
     comments: 4360
@@ -146,8 +146,8 @@ loc:
     blanks: 123
     files: 18
   Sh:
-    code: 5416
-    comments: 1262
+    code: 5428
+    comments: 1264
     blanks: 505
     files: 69
   PowerShell:
@@ -242,20 +242,20 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 90835
-    blanks: 17450
-    files: 285
+    comments: 92114
+    blanks: 17643
+    files: 288
   Text:
     code: 0
     comments: 37
     blanks: 4
     files: 4
 total:
-  code: 1587898
-  comments: 281181
-  blanks: 140873
-  files: 9093
+  code: 1603417
+  comments: 284148
+  blanks: 142017
+  files: 9220
 ---
 
 ---
-{"id":497606404,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPbFNk84dqN8E","tag_name":"v1.12.0","target_commitish":"main","name":"v1.12.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-25T18:26:38Z","updated_at":"2026-12-25T18:51:28Z","published_at":"2026-12-25T18:51:28Z","assets":[{"id":942113487,"node_id":"RA_kwDOPbFNk844J4LP","name":"pi-1.12.0-source.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":26055211,"digest":"sha256:fd11c78280adc9c2c06e4c013e7639c598d4cc8e9a260c25160c294e7b64689d","download_count":2672,"created_at":"2026-12-25T18:29:44Z","updated_at":"2026-12-25T18:29:58Z"},{"id":942113764,"node_id":"RA_kwDOPbFNk844J4Pk","name":"pi-coding-agent-install-package-lock.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":52262,"digest":"sha256:723aded789de275b7270d54bd36f651275f070aa0f063001518df7536c740b85","download_count":5483,"created_at":"2026-12-25T18:29:49Z","updated_at":"2026-12-25T18:29:49Z"},{"id":942113730,"node_id":"RA_kwDOPbFNk844J4PC","name":"pi-coding-agent-install-package.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":319,"digest":"sha256:2d29ee73facb3f45bff8b036441c6e5b98428f7a43876010e1bb0a04a85007a0","download_count":5430,"created_at":"2026-12-25T18:29:48Z","updated_at":"2026-12-25T18:29:48Z"},{"id":942113483,"node_id":"RA_kwDOPbFNk844J4LL","name":"pi-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":48242670,"digest":"sha256:fbf4a8baf545d3f020c75f69bc4a4222ccad5c30a526c17d54716d7c7069f208","download_count":17013,"created_at":"2026-12-25T18:29:44Z","updated_at":"2026-12-25T18:29:46Z"},{"id":942113486,"node_id":"RA_kwDOPbFNk844J4LO","name":"pi-darwin-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":50749610,"digest":"sha256:9f80ba641a765dbc97279397f41b635e0a2888094fca70031c132852756e6bcb","download_count":8524,"created_at":"2026-12-25T18:29:44Z","updated_at":"2026-12-25T18:29:57Z"},{"id":942113488,"node_id":"RA_kwDOPbFNk844J4LQ","name":"pi-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":58951627,"digest":"sha256:5c3c02ebf6df79153b7dba9642b57f42868e00bc6439f43c258b80bb6ac270b7","download_count":5630,"created_at":"2026-12-25T18:29:44Z","updated_at":"2026-12-25T18:29:47Z"},{"id":942113489,"node_id":"RA_kwDOPbFNk844J4LR","name":"pi-linux-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":59087655,"digest":"sha256:993e539ef8b49a0b90e6ea2bf343521af1f340917e4bbeef66c30b71711a0966","download_count":30158,"created_at":"2026-12-25T18:29:44Z","updated_at":"2026-12-25T18:29:48Z"},{"id":942113680,"node_id":"RA_kwDOPbFNk844J4OQ","name":"pi-windows-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":56780852,"digest":"sha256:db7358c9f332f7e722cc9fc5a28c399e9943cecac97562cb0a96e956890a29c1","download_count":513,"created_at":"2026-12-25T18:29:47Z","updated_at":"2026-12-25T18:29:51Z"},{"id":942113661,"node_id":"RA_kwDOPbFNk844J4N9","name":"pi-windows-x64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":62104500,"digest":"sha256:e5a6085dabaeb534bf3893efab2976c56513dc14b61434e8e70c62af624950ee","download_count":15707,"created_at":"2026-12-25T18:29:47Z","updated_at":"2026-12-25T18:29:49Z"},{"id":942113810,"node_id":"RA_kwDOPbFNk844J4QS","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":823,"digest":"sha256:4537756dbf96d44b870864c48ec8a1ee308ceaa2f5b7610b4e5d0688b2952921","download_count":19675,"created_at":"2026-12-25T18:29:49Z","updated_at":"2026-12-25T18:29:50Z"}],"body":"### Changed\n\n- Changed the Radius MCP install description\n- Changed the Google AI Ultra plan's expired sign-in and sign-in errors to say \"Please sign in again\" instead of \"Run /login to sign in again\"\n\n### Fixed\n\n- Fixed a moderate ReDoS in version range parsing by updating `semver` to 7.8.6 ([GHSA-rfgr-cjwv-66j6](https://github.com/advisories/GHSA-rfgr-cjwv-66j6))\n- Fixed the `bash` tool's timeout message for a shell that had already exited counting the shell's run time from after the setup that follows `spawn()` instead of from when `spawn()` returned, so slow setup made a shell that ran `sleep 0.2` report \"exited with code 3 after 0 seconds\" ([#11613](https://github.com/earendil-works/pi/issues/11613))\n","reactions":{"total_count":17,"+1":6,"-1":0,"laugh":0,"hooray":3,"confused":0,"heart":5,"rocket":3,"eyes":0}}
+{"id":497606404,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPbFNk84dqN8E","tag_name":"v1.12.0","target_commitish":"main","name":"v1.12.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-25T18:26:38Z","updated_at":"2026-12-25T18:51:28Z","published_at":"2026-12-25T18:51:28Z","assets":[{"id":942113487,"node_id":"RA_kwDOPbFNk844J4LP","name":"pi-1.12.0-source.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":26055211,"digest":"sha256:fd11c78280adc9c2c06e4c013e7639c598d4cc8e9a260c25160c294e7b64689d","download_count":2886,"created_at":"2026-12-25T18:29:44Z","updated_at":"2026-12-25T18:29:58Z"},{"id":942113764,"node_id":"RA_kwDOPbFNk844J4Pk","name":"pi-coding-agent-install-package-lock.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":52262,"digest":"sha256:723aded789de275b7270d54bd36f651275f070aa0f063001518df7536c740b85","download_count":5871,"created_at":"2026-12-25T18:29:49Z","updated_at":"2026-12-25T18:29:49Z"},{"id":942113730,"node_id":"RA_kwDOPbFNk844J4PC","name":"pi-coding-agent-install-package.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":319,"digest":"sha256:2d29ee73facb3f45bff8b036441c6e5b98428f7a43876010e1bb0a04a85007a0","download_count":5825,"created_at":"2026-12-25T18:29:48Z","updated_at":"2026-12-25T18:29:48Z"},{"id":942113483,"node_id":"RA_kwDOPbFNk844J4LL","name":"pi-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":48242670,"digest":"sha256:fbf4a8baf545d3f020c75f69bc4a4222ccad5c30a526c17d54716d7c7069f208","download_count":19222,"created_at":"2026-12-25T18:29:44Z","updated_at":"2026-12-25T18:29:46Z"},{"id":942113486,"node_id":"RA_kwDOPbFNk844J4LO","name":"pi-darwin-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":50749610,"digest":"sha256:9f80ba641a765dbc97279397f41b635e0a2888094fca70031c132852756e6bcb","download_count":10087,"created_at":"2026-12-25T18:29:44Z","updated_at":"2026-12-25T18:29:57Z"},{"id":942113488,"node_id":"RA_kwDOPbFNk844J4LQ","name":"pi-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":58951627,"digest":"sha256:5c3c02ebf6df79153b7dba9642b57f42868e00bc6439f43c258b80bb6ac270b7","download_count":6215,"created_at":"2026-12-25T18:29:44Z","updated_at":"2026-12-25T18:29:47Z"},{"id":942113489,"node_id":"RA_kwDOPbFNk844J4LR","name":"pi-linux-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":59087655,"digest":"sha256:993e539ef8b49a0b90e6ea2bf343521af1f340917e4bbeef66c30b71711a0966","download_count":33168,"created_at":"2026-12-25T18:29:44Z","updated_at":"2026-12-25T18:29:48Z"},{"id":942113680,"node_id":"RA_kwDOPbFNk844J4OQ","name":"pi-windows-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":56780852,"digest":"sha256:db7358c9f332f7e722cc9fc5a28c399e9943cecac97562cb0a96e956890a29c1","download_count":568,"created_at":"2026-12-25T18:29:47Z","updated_at":"2026-12-25T18:29:51Z"},{"id":942113661,"node_id":"RA_kwDOPbFNk844J4N9","name":"pi-windows-x64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":62104500,"digest":"sha256:e5a6085dabaeb534bf3893efab2976c56513dc14b61434e8e70c62af624950ee","download_count":17083,"created_at":"2026-12-25T18:29:47Z","updated_at":"2026-12-25T18:29:49Z"},{"id":942113810,"node_id":"RA_kwDOPbFNk844J4QS","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":823,"digest":"sha256:4537756dbf96d44b870864c48ec8a1ee308ceaa2f5b7610b4e5d0688b2952921","download_count":22564,"created_at":"2026-12-25T18:29:49Z","updated_at":"2026-12-25T18:29:50Z"}],"body":"### Changed\n\n- Changed the Radius MCP install description\n- Changed the Google AI Ultra plan's expired sign-in and sign-in errors to say \"Please sign in again\" instead of \"Run /login to sign in again\"\n\n### Fixed\n\n- Fixed a moderate ReDoS in version range parsing by updating `semver` to 7.8.6 ([GHSA-rfgr-cjwv-66j6](https://github.com/advisories/GHSA-rfgr-cjwv-66j6))\n- Fixed the `bash` tool's timeout message for a shell that had already exited counting the shell's run time from after the setup that follows `spawn()` instead of from when `spawn()` returned, so slow setup made a shell that ran `sleep 0.2` report \"exited with code 3 after 0 seconds\" ([#11613](https://github.com/earendil-works/pi/issues/11613))\n","reactions":{"total_count":21,"+1":7,"-1":0,"laugh":0,"hooray":4,"confused":0,"heart":6,"rocket":4,"eyes":0}}

@@ -1,0 +1,260 @@
+about:
+  description: "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+  license: MIT
+  homepage: 
+  head: fb582c9
+  archived: false
+  latestVersion: "v1.12.0"
+  latestRelease: "v1.12.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:28:40Z
+timeline:
+  created: 2025-08-09
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-25
+  lastRelease: 2026-12-25
+  lastPrerelease: 
+popularity:
+  star: 131130
+  watcher: 370
+  fork: 17098
+  release: 287
+  contributor: 322
+  pullRequest: 4298
+  issue: 9130
+language:
+  TypeScript: 65080319
+  Swift: 1622369
+  HTML: 897480
+  C#: 845091
+  CSS: 548628
+  JavaScript: 504785
+  Shell: 388284
+  PowerShell: 77217
+  C: 37872
+  Python: 15454
+  Nix: 6991
+  Objective-C: 5876
+  Makefile: 2226
+  Dockerfile: 1970
+  Perl: 1594
+  Batchfile: 338
+totalBytes: 70036494
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 6
+    mergedPR: 176
+    openPR: 22
+    closedIssue: 780
+    openIssue: 23
+    commit: 5563
+  last60d:
+    since: 2026-11-03
+    release: 11
+    mergedPR: 387
+    openPR: 40
+    closedIssue: 1375
+    openIssue: 98
+    commit: 8882
+  last90d:
+    since: 2026-10-04
+    release: 19
+    mergedPR: 536
+    openPR: 48
+    closedIssue: 2216
+    openIssue: 192
+    commit: 9583
+  last180d:
+    since: 2026-07-06
+    release: 46
+    mergedPR: 953
+    openPR: 55
+    closedIssue: 4965
+    openIssue: 262
+    commit: 11418
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 1463
+    openPR: 56
+    closedIssue: 8610
+    openIssue: 273
+    commit: 14408
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 1604
+    openPR: 56
+    closedIssue: 8857
+    openIssue: 273
+    commit: 16302
+total:
+  release: 287
+  mergedPR: 1605
+  openPR: 60
+  closedIssue: 8857
+  openIssue: 273
+  commit: 16302
+---
+path: /home/runner/.x-repo/github.com/earendil-works/pi
+collectedAt: 2027-01-02T07:29:20Z
+loc:
+  TypeScript:
+    code: 1171622
+    comments: 155034
+    blanks: 103881
+    files: 6671
+  Json:
+    code: 187447
+    comments: 0
+    blanks: 22
+    files: 556
+  Tsx:
+    code: 132609
+    comments: 18100
+    blanks: 9423
+    files: 976
+  Swift:
+    code: 25811
+    comments: 6901
+    blanks: 2956
+    files: 203
+  Rust:
+    code: 17239
+    comments: 448
+    blanks: 1245
+    files: 55
+  JavaScript:
+    code: 15882
+    comments: 849
+    blanks: 1076
+    files: 90
+  Css:
+    code: 14185
+    comments: 2125
+    blanks: 2557
+    files: 143
+  CSharp:
+    code: 12644
+    comments: 4360
+    blanks: 1564
+    files: 88
+  Html:
+    code: 8196
+    comments: 16
+    blanks: 123
+    files: 18
+  Sh:
+    code: 5428
+    comments: 1264
+    blanks: 505
+    files: 69
+  PowerShell:
+    code: 1129
+    comments: 262
+    blanks: 69
+    files: 19
+  C:
+    code: 726
+    comments: 23
+    blanks: 79
+    files: 5
+  Bash:
+    code: 606
+    comments: 192
+    blanks: 49
+    files: 1
+  CHeader:
+    code: 333
+    comments: 6
+    blanks: 30
+    files: 3
+  Python:
+    code: 218
+    comments: 62
+    blanks: 41
+    files: 3
+  Nix:
+    code: 195
+    comments: 14
+    blanks: 27
+    files: 2
+  ObjectiveC:
+    code: 125
+    comments: 0
+    blanks: 7
+    files: 1
+  MsBuild:
+    code: 108
+    comments: 39
+    blanks: 0
+    files: 4
+  XcodeConfig:
+    code: 76
+    comments: 53
+    blanks: 11
+    files: 4
+  Xaml:
+    code: 51
+    comments: 10
+    blanks: 0
+    files: 2
+  Toml:
+    code: 46
+    comments: 1
+    blanks: 5
+    files: 2
+  Svg:
+    code: 42
+    comments: 5
+    blanks: 0
+    files: 6
+  Dockerfile:
+    code: 40
+    comments: 7
+    blanks: 4
+    files: 2
+  Xml:
+    code: 37
+    comments: 9
+    blanks: 0
+    files: 1
+  Perl:
+    code: 32
+    comments: 9
+    blanks: 1
+    files: 1
+  Makefile:
+    code: 29
+    comments: 12
+    blanks: 11
+    files: 1
+  Bitbake:
+    code: 16
+    comments: 18
+    blanks: 2
+    files: 1
+  Batch:
+    code: 11
+    comments: 0
+    blanks: 3
+    files: 1
+  Markdown:
+    code: 0
+    comments: 92114
+    blanks: 17643
+    files: 288
+  Text:
+    code: 0
+    comments: 37
+    blanks: 4
+    files: 4
+total:
+  code: 1603417
+  comments: 284148
+  blanks: 142017
+  files: 9220
+---
+
+---
